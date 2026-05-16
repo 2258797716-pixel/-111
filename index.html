@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的视频</title>
+    <style>
+        /* 这里是一些基础的排版设计，使用极简的暗色风格 */
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #000000; /* 纯黑背景，更有质感 */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh; /* 让内容占据完整的屏幕高度 */
+            overflow: hidden;
+        }
+
+        video {
+            max-width: 100%;
+            max-height: 100%;
+            outline: none; /* 去除点击时的边框 */
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 
+      autoplay: 自动播放
+      muted: 静音（现代浏览器强制要求静音才能自动播放）
+      loop: 循环播放
+      controls: 显示播放控制条（进度、音量、全屏等）
+      playsinline: 在手机上也能内联播放，不会直接全屏弹出来
+    -->
+    <video src="video.mp4" autoplay muted loop controls playsinline></video>
+
+</body>
+</html>
